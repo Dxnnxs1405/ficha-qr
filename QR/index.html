@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Información de Contacto</title>
+    <style>
+        /* Estilos generales RESPONSIVE */
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #f4f7f6; 
+            display: flex; 
+            justify-content: center; 
+            padding: 20px;
+            margin: 0;
+            min-height: 100vh; /* Asegura que cubra todo el alto */
+        }
+
+        /* Tarjeta principal RESPONSIVE */
+        .card { 
+            background: white; 
+            width: 100%; 
+            max-width: 400px; /* Ancho máximo en pantallas grandes */
+            border-radius: 20px; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+            overflow: hidden;
+            border-top: 8px solid #d9534f; /* Color tipo emergencia/médico */
+            margin-bottom: 20px;
+        }
+
+        /* Contenedor de la foto y el encabezado */
+        .header {
+            background: #d9534f;
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+        }
+
+        /* ESTILOS PARA LA FOTO (RESPONSIVE) */
+        .foto-contenedor {
+            width: 120px; /* Tamaño fijo en píxeles */
+            height: 120px; /* Tamaño fijo en píxeles */
+            margin: 0 auto 15px auto; /* Centrado y con margen inferior */
+            border-radius: 50%; /* Hace el contenedor circular */
+            overflow: hidden; /* Corta la imagen si es más grande */
+            border: 4px solid white; /* Borde blanco alrededor */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* Sombra para resaltar */
+        }
+
+        .foto-contenedor img {
+            width: 100%; /* Ocupa todo el ancho del contenedor */
+            height: 100%; /* Ocupa todo el alto del contenedor */
+            object-fit: cover; /* Recorta y ajusta la imagen sin deformarla */
+            display: block; /* Elimina espacios vacíos */
+        }
+
+        .header h2 { 
+            margin: 0; 
+            font-size: 1.4rem; 
+            font-weight: bold;
+        }
+
+        .content { padding: 25px; }
+
+        /* Filas de información */
+        .info-group {
+            margin-bottom: 15px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .info-group:last-child {
+            border-bottom: none; /* Quita la línea al último elemento */
+        }
+
+        .label { 
+            font-size: 0.85rem; 
+            color: #888; 
+            text-transform: uppercase; 
+            font-weight: bold;
+            display: block;
+        }
+
+        .value { 
+            font-size: 1.1rem; 
+            color: #333; 
+            margin-top: 3px; 
+            display: block;
+            word-wrap: break-word; /* Rompe palabras largas si no caben (ej. direcciones) */
+        }
+
+        .blood-type {
+            color: #d9534f;
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        /* Botón responsive */
+        .btn-call {
+            display: block;
+            background: #28a745;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            text-decoration: none;
+            border-radius: 10px;
+            margin-top: 20px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* Ajustes adicionales para pantallas muy pequeñas */
+        @media (max-width: 320px) {
+            .content { padding: 15px; }
+            .foto-contenedor { width: 100px; height: 100px; }
+            .header h2 { font-size: 1.2rem; }
+            .value { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="header">
+            <div class="foto-contenedor">
+                <img src="foto.jpg" alt="Foto de la persona">
+            </div>
+            <h2>Ficha de Información</h2>
+        </div>
+
+        <div class="content">
+            <div class="info-group">
+                <span class="label">Nombres y Apellidos</span>
+                <span class="value">Juan Pérez García</span>
+            </div>
+
+            <div class="info-group">
+                <span class="label">Ciudad</span>
+                <span class="value">La Victoria, Lambayeque</span>
+            </div>
+
+            <div class="info-group">
+                <span class="label">Dirección</span>
+                <span class="value">Av. Las Palmeras 123, Urb. Los Olivos</span>
+            </div>
+
+            <div class="info-group">
+                <span class="label">Tipo de Sangre</span>
+                <span class="value blood-type">O+ (Positivo)</span>
+            </div>
+
+            <div class="info-group">
+                <span class="label">Teléfono Familiar Cercano</span>
+                <span class="value">987 654 321 (Mamá)</span>
+            </div>
+
+            <div class="info-group">
+                <span class="label">Segundo Contacto</span>
+                <span class="value">912 345 678 (Hermano)</span>
+            </div>
+
+            <a href="tel:987654321" class="btn-call">Llamar a Familiar</a>
+        </div>
+    </div>
+
+</body>
+</html>
